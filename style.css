@@ -821,6 +821,42 @@ canvas#hero-lightpass {
     font-weight: 300;
 }
 
+.timeline-list,
+.project-points {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.timeline-list li,
+.project-points li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 0.96rem;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    font-weight: 300;
+}
+
+.timeline-list li::before,
+.project-points li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.7em;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--color-accent-lavender);
+}
+
+.project-points {
+    margin: -8px 0 24px;
+}
+
 /* --- 4. PROJECTS SECTION --- */
 .projects-container {
     display: flex;
